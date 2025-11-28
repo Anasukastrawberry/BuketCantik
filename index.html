@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Buket Bunga — Toko Bunga Cantik</title>
+  <meta name="description" content="Toko buket bunga online — pesan buket untuk ulang tahun, anniversary, dan acara spesial." />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Buket Cantik</a>
+      <nav class="nav">
+        <a href="#produk">Produk</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak" class="btn btn-primary">Pesan Sekarang</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <h1>Buket bunga segar untuk momen spesialmu</h1>
+        <p>Pesan mudah, pengiriman cepat, dan kemasan cantik. Pilih dari koleksi buket kami untuk ulang tahun, anniversary, atau sekadar menyapa.</p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn btn-primary">Lihat Koleksi</a>
+          <a href="#kontak" class="btn btn-outline">Hubungi Kami</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="produk" class="section container">
+      <h2 class="section-title">Produk Populer</h2>
+      <p class="lead">Pilihan favorit pelanggan — cocok untuk hadiah dan acara.</p>
+      <div class="grid products">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="8e738e32c138b5aaadf95ae53ccb8667.jpg" alt="Buket Mawar Merah">
+          <div class="card-body">
+            <h3>Buket Mawar Merah</h3>
+            <p class="price">Rp 150.000</p>
+            <p class="desc">Mawar segar yang dirangkai elegan untuk ungkapan cinta.</p>
+            <div class="card-actions">
+              <a class="btn" href="#kontak">Pesan</a>
+              <a class="link" href="#">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="7ae29856496f6638883e9b07d8f65f1e.jpg" alt="Buket Mix Pastel">
+          <div class="card-body">
+            <h3>Buket Pastel Mix</h3>
+            <p class="price">Rp 200.000</p>
+            <p class="desc">Campuran bunga pastel untuk suasana manis dan hangat.</p>
+            <div class="card-actions">
+              <a class="btn" href="#kontak">Pesan</a>
+              <a class="link" href="#">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="bouquet-standing-flower-buket-jakarta-instant (1).jpg" alt="Standing Flower">
+          <div class="card-body">
+            <h3>Standing Flower</h3>
+            <p class="price">Rp 450.000</p>
+            <p class="desc">Pilihan cocok untuk acara duka atau pembukaan toko.</p>
+            <div class="card-actions">
+              <a class="btn" href="#kontak">Pesan</a>
+              <a class="link" href="#">Detail</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeri" class="section container">
+      <h2 class="section-title">Galeri</h2>
+      <div class="grid gallery">
+        <img src="https://images.unsplash.com/photo-1495121605193-b116b5b09a3a?q=80&w=800&auto=format&fit=crop" alt="Galeri 1">
+        <img src="https://images.unsplash.com/photo-1469053913977-1d2f0096703b?q=80&w=800&auto=format&fit=crop" alt="Galeri 2">
+        <img src="https://images.unsplash.com/photo-1519337265831-281ec6cc8514?q=80&w=800&auto=format&fit=crop" alt="Galeri 3">
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=800&auto=format&fit=crop" alt="Galeri 4">
+      </div>
+    </section>
+
+    <section id="tentang" class="section about container">
+      <h2 class="section-title">Tentang Kami</h2>
+      <div class="about-inner">
+        <p>Kami adalah toko bunga lokal yang berfokus pada kualitas, kesegaran, dan penyampaian pesan lewat rangkaian bunga. Setiap buket dirangkai tangan dengan bahan terbaik.</p>
+        <ul>
+          <li>Pengiriman same-day (wilayah tertentu)</li>
+          <li>Pembayaran mudah: transfer bank, e-wallet, COD</li>
+          <li>Pesanan kustom dan korporat tersedia</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="kontak" class="section contact container">
+      <h2 class="section-title">Kontak & Pesan</h2>
+      <div class="contact-grid">
+        <form class="form" action="#" onsubmit="event.preventDefault(); alert('Terima kasih! Kami akan menghubungi Anda.');">
+          <label>Nama lengkap<label class="required">*</label>
+            <input type="text" name="nama" required>
+          </label>
+
+          <label>Nomor WhatsApp<label class="required">*</label>
+            <input type="tel" name="hp" placeholder="08xx" required>
+          </label>
+
+          <label>Pesan / Pilihan buket
+            <textarea name="pesan" rows="4" placeholder="Contoh: Buket Mawar Merah - 1 pcs"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Kirim Pesanan</button>
+            <button type="reset" class="btn btn-outline">Reset</button>
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <h3>Info</h3>
+          <p>WhatsApp: +62 812-9754-3475</p>
+          <p>Jam operasional: Senin - Minggu, 08:00 - 20:00</p>
+          <p>Alamat: Jl. Mawar No. 10, Kota Cantik</p>
+          <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Tokopedia</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="small">Desain responsif • Mudah diakses • Siap jualan</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', ()=> nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
